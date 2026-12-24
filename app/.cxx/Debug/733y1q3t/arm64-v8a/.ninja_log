@@ -1,0 +1,4 @@
+# ninja log v5
+573	11400	8198187517974363	_deps/llama-build/ggml/src/CMakeFiles/ggml-base.dir/ggml-alloc.c.o	1d92c00a1b8572a4
+212	20454	8198187606716068	_deps/llama-build/ggml/src/CMakeFiles/ggml-base.dir/ggml.c.o	efc9f2ddf38197ca
+55	35921	8198187759179782	CMakeFiles/localintent_llama.dir/llama_bridge.cpp.o	b6dae46d08c939a1

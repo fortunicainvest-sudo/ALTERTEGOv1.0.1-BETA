@@ -1,0 +1,37 @@
+# OpenPhoneUse proposal v2 — contrainte de génération (llama.cpp --grammar-file).
+# Ordre des clés FIXE : le prompt doit montrer exactement cet ordre au modèle.
+# Chaque outil n'accepte que son propre objet `slots` (mêmes règles que contract/proposal_schema.v2.json).
+
+root ::= "{" ws
+         "\"task_id\"" ws ":" ws string ws "," ws
+         "\"language\"" ws ":" ws language ws "," ws
+         "\"intent\"" ws ":" ws string ws "," ws
+         "\"tool\"" ws ":" ws tool-slots ws "," ws
+         "\"missing_slots\"" ws ":" ws str-array ws "," ws
+         "\"confidence\"" ws ":" ws confidence ws "," ws
+         "\"source\"" ws ":" ws source ws "," ws
+         "\"tts_hint\"" ws ":" ws string ws
+         "}"
+
+tool-slots ::= none-part | find-part | sms-part | open-part | tap-part | alarm-part
+
+none-part  ::= "\"none\"" ws "," ws "\"slots\"" ws ":" ws "{" ws "}"
+find-part  ::= "\"find_contact\"" ws "," ws "\"slots\"" ws ":" ws "{" ws "\"name\"" ws ":" ws nonempty ws "}"
+sms-part   ::= "\"send_sms\"" ws "," ws "\"slots\"" ws ":" ws "{" ws "\"recipient\"" ws ":" ws nonempty ws "," ws "\"body\"" ws ":" ws nonempty ws "}"
+open-part  ::= "\"open_app\"" ws "," ws "\"slots\"" ws ":" ws "{" ws "\"app\"" ws ":" ws nonempty ws "}"
+tap-part   ::= "\"tap_element\"" ws "," ws "\"slots\"" ws ":" ws "{" ws "\"element_ref\"" ws ":" ws "\"e" [0-9] [0-9]? [0-9]? [0-9]? "\"" ws "}"
+alarm-part ::= "\"set_alarm\"" ws "," ws "\"slots\"" ws ":" ws "{" ws "\"time\"" ws ":" ws "\"" hhmm "\"" ws "}"
+
+hhmm ::= ([01] [0-9] | "2" [0-3]) ":" [0-5] [0-9]
+
+language ::= "\"fr\"" | "\"en\"" | "\"ko\""
+source   ::= "\"user\"" | "\"notification\"" | "\"screen\""
+confidence ::= [01] ("." [0-9] [0-9]?)?
+
+str-array ::= "[" ws "]" | "[" ws string (ws "," ws string)* ws "]"
+
+nonempty ::= "\"" char+ "\""
+string   ::= "\"" char* "\""
+char     ::= [^"\\\x7F\x00-\x1F] | "\\" (["\\/bfnrt] | "u" [0-9a-fA-F] [0-9a-fA-F] [0-9a-fA-F] [0-9a-fA-F])
+
+ws ::= [ \t\n]*

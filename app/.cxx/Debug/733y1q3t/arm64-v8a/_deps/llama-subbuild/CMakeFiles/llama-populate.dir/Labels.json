@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "D:/ETERNAL SOFTWEAR/Alterego-HH-Android-v0.3.1-llama/Alterego-HH-Android-v0.3.1-llama/app/.cxx/Debug/733y1q3t/arm64-v8a/_deps/llama-subbuild/CMakeFiles/llama-populate"
+		},
+		{
+			"file" : "D:/ETERNAL SOFTWEAR/Alterego-HH-Android-v0.3.1-llama/Alterego-HH-Android-v0.3.1-llama/app/.cxx/Debug/733y1q3t/arm64-v8a/_deps/llama-subbuild/CMakeFiles/llama-populate.rule"
+		},
+		{
+			"file" : "D:/ETERNAL SOFTWEAR/Alterego-HH-Android-v0.3.1-llama/Alterego-HH-Android-v0.3.1-llama/app/.cxx/Debug/733y1q3t/arm64-v8a/_deps/llama-subbuild/CMakeFiles/llama-populate-complete.rule"
+		},
+		{
+			"file" : "D:/ETERNAL SOFTWEAR/Alterego-HH-Android-v0.3.1-llama/Alterego-HH-Android-v0.3.1-llama/app/.cxx/Debug/733y1q3t/arm64-v8a/_deps/llama-subbuild/llama-populate-prefix/src/llama-populate-stamp/llama-populate-build.rule"
+		},
+		{
+			"file" : "D:/ETERNAL SOFTWEAR/Alterego-HH-Android-v0.3.1-llama/Alterego-HH-Android-v0.3.1-llama/app/.cxx/Debug/733y1q3t/arm64-v8a/_deps/llama-subbuild/llama-populate-prefix/src/llama-populate-stamp/llama-populate-configure.rule"
+		},
+		{
+			"file" : "D:/ETERNAL SOFTWEAR/Alterego-HH-Android-v0.3.1-llama/Alterego-HH-Android-v0.3.1-llama/app/.cxx/Debug/733y1q3t/arm64-v8a/_deps/llama-subbuild/llama-populate-prefix/src/llama-populate-stamp/llama-populate-download.rule"
+		},
+		{
+			"file" : "D:/ETERNAL SOFTWEAR/Alterego-HH-Android-v0.3.1-llama/Alterego-HH-Android-v0.3.1-llama/app/.cxx/Debug/733y1q3t/arm64-v8a/_deps/llama-subbuild/llama-populate-prefix/src/llama-populate-stamp/llama-populate-install.rule"
+		},
+		{
+			"file" : "D:/ETERNAL SOFTWEAR/Alterego-HH-Android-v0.3.1-llama/Alterego-HH-Android-v0.3.1-llama/app/.cxx/Debug/733y1q3t/arm64-v8a/_deps/llama-subbuild/llama-populate-prefix/src/llama-populate-stamp/llama-populate-mkdir.rule"
+		},
+		{
+			"file" : "D:/ETERNAL SOFTWEAR/Alterego-HH-Android-v0.3.1-llama/Alterego-HH-Android-v0.3.1-llama/app/.cxx/Debug/733y1q3t/arm64-v8a/_deps/llama-subbuild/llama-populate-prefix/src/llama-populate-stamp/llama-populate-patch.rule"
+		},
+		{
+			"file" : "D:/ETERNAL SOFTWEAR/Alterego-HH-Android-v0.3.1-llama/Alterego-HH-Android-v0.3.1-llama/app/.cxx/Debug/733y1q3t/arm64-v8a/_deps/llama-subbuild/llama-populate-prefix/src/llama-populate-stamp/llama-populate-test.rule"
+		},
+		{
+			"file" : "D:/ETERNAL SOFTWEAR/Alterego-HH-Android-v0.3.1-llama/Alterego-HH-Android-v0.3.1-llama/app/.cxx/Debug/733y1q3t/arm64-v8a/_deps/llama-subbuild/llama-populate-prefix/src/llama-populate-stamp/llama-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"llama-populate"
+		],
+		"name" : "llama-populate"
+	}
+}

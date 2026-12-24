@@ -1,0 +1,211 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10.0"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "_deps/llama-build",
+					"childIndexes" : 
+					[
+						2,
+						5
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-_deps.llama-build-Debug-f459149651bd85492292.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.14"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "D:/ETERNAL SOFTWEAR/Alterego-HH-Android-v0.3.1-llama/Alterego-HH-Android-v0.3.1-llama/app/.cxx/Debug/733y1q3t/arm64-v8a/_deps/llama-src"
+				},
+				{
+					"build" : "_deps/llama-build/ggml",
+					"childIndexes" : 
+					[
+						3
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-_deps.llama-build.ggml-Debug-6ffbfc113f87bb850e17.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.14"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 2,
+					"source" : "D:/ETERNAL SOFTWEAR/Alterego-HH-Android-v0.3.1-llama/Alterego-HH-Android-v0.3.1-llama/app/.cxx/Debug/733y1q3t/arm64-v8a/_deps/llama-src/ggml"
+				},
+				{
+					"build" : "_deps/llama-build/ggml/src",
+					"childIndexes" : 
+					[
+						4
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-_deps.llama-build.ggml.src-Debug-c34eb205934263f58945.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.14"
+					},
+					"parentIndex" : 2,
+					"projectIndex" : 2,
+					"source" : "D:/ETERNAL SOFTWEAR/Alterego-HH-Android-v0.3.1-llama/Alterego-HH-Android-v0.3.1-llama/app/.cxx/Debug/733y1q3t/arm64-v8a/_deps/llama-src/ggml/src",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				},
+				{
+					"build" : "_deps/llama-build/ggml/src/ggml-cpu",
+					"jsonFile" : "directory-_deps.llama-build.ggml.src.ggml-cpu-Debug-cbe381900f2e5f1042a5.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.14"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 2,
+					"source" : "D:/ETERNAL SOFTWEAR/Alterego-HH-Android-v0.3.1-llama/Alterego-HH-Android-v0.3.1-llama/app/.cxx/Debug/733y1q3t/arm64-v8a/_deps/llama-src/ggml/src/ggml-cpu"
+				},
+				{
+					"build" : "_deps/llama-build/src",
+					"jsonFile" : "directory-_deps.llama-build.src-Debug-2fcc2b35af66ea522452.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.14"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "D:/ETERNAL SOFTWEAR/Alterego-HH-Android-v0.3.1-llama/Alterego-HH-Android-v0.3.1-llama/app/.cxx/Debug/733y1q3t/arm64-v8a/_deps/llama-src/src",
+					"targetIndexes" : 
+					[
+						3
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "localintent_llama",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"childIndexes" : 
+					[
+						2
+					],
+					"directoryIndexes" : 
+					[
+						1,
+						5
+					],
+					"name" : "llama.cpp",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						3
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						2,
+						3,
+						4
+					],
+					"name" : "ggml",
+					"parentIndex" : 1,
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 3,
+					"id" : "ggml::@5dca07ab0e77b5af6ddc",
+					"jsonFile" : "target-ggml-Debug-b1a41c227797ed2e72ad.json",
+					"name" : "ggml",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "ggml-base::@5dca07ab0e77b5af6ddc",
+					"jsonFile" : "target-ggml-base-Debug-39f85e861d6a86bef033.json",
+					"name" : "ggml-base",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "ggml-cpu::@5dca07ab0e77b5af6ddc",
+					"jsonFile" : "target-ggml-cpu-Debug-af8c7d073b74dc96a021.json",
+					"name" : "ggml-cpu",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "llama::@af043c1aa1ae7f9d767d",
+					"jsonFile" : "target-llama-Debug-152190142ef1cca57aaf.json",
+					"name" : "llama",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "localintent_llama::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-localintent_llama-Debug-31d6d8c30233aa5b3228.json",
+					"name" : "localintent_llama",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/ETERNAL SOFTWEAR/Alterego-HH-Android-v0.3.1-llama/Alterego-HH-Android-v0.3.1-llama/app/.cxx/Debug/733y1q3t/arm64-v8a",
+		"source" : "D:/ETERNAL SOFTWEAR/Alterego-HH-Android-v0.3.1-llama/Alterego-HH-Android-v0.3.1-llama/app/src/main/cpp"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

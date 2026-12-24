@@ -1,0 +1,71 @@
+{
+  "buildFiles": [
+    "D:\\ETERNAL SOFTWEAR\\Alterego-HH-Android-v0.3.1-llama\\Alterego-HH-Android-v0.3.1-llama\\app\\.cxx\\Debug\\733y1q3t\\arm64-v8a\\_deps\\llama-src\\CMakeLists.txt",
+    "D:\\ETERNAL SOFTWEAR\\Alterego-HH-Android-v0.3.1-llama\\Alterego-HH-Android-v0.3.1-llama\\app\\.cxx\\Debug\\733y1q3t\\arm64-v8a\\_deps\\llama-src\\ggml\\CMakeLists.txt",
+    "D:\\ETERNAL SOFTWEAR\\Alterego-HH-Android-v0.3.1-llama\\Alterego-HH-Android-v0.3.1-llama\\app\\.cxx\\Debug\\733y1q3t\\arm64-v8a\\_deps\\llama-src\\ggml\\src\\CMakeLists.txt",
+    "D:\\ETERNAL SOFTWEAR\\Alterego-HH-Android-v0.3.1-llama\\Alterego-HH-Android-v0.3.1-llama\\app\\.cxx\\Debug\\733y1q3t\\arm64-v8a\\_deps\\llama-src\\ggml\\src\\ggml-cpu\\CMakeLists.txt",
+    "D:\\ETERNAL SOFTWEAR\\Alterego-HH-Android-v0.3.1-llama\\Alterego-HH-Android-v0.3.1-llama\\app\\.cxx\\Debug\\733y1q3t\\arm64-v8a\\_deps\\llama-src\\src\\CMakeLists.txt",
+    "D:\\ETERNAL SOFTWEAR\\Alterego-HH-Android-v0.3.1-llama\\Alterego-HH-Android-v0.3.1-llama\\app\\src\\main\\cpp\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "C:\\Users\\THEGODOFBUSINESSMAN\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-C",
+      "D:\\ETERNAL SOFTWEAR\\Alterego-HH-Android-v0.3.1-llama\\Alterego-HH-Android-v0.3.1-llama\\app\\.cxx\\Debug\\733y1q3t\\arm64-v8a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "C:\\Users\\THEGODOFBUSINESSMAN\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-C",
+    "D:\\ETERNAL SOFTWEAR\\Alterego-HH-Android-v0.3.1-llama\\Alterego-HH-Android-v0.3.1-llama\\app\\.cxx\\Debug\\733y1q3t\\arm64-v8a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "ggml::@5dca07ab0e77b5af6ddc": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "ggml",
+      "output": "D:\\ETERNAL SOFTWEAR\\Alterego-HH-Android-v0.3.1-llama\\Alterego-HH-Android-v0.3.1-llama\\app\\.cxx\\Debug\\733y1q3t\\arm64-v8a\\_deps\\llama-build\\ggml\\src\\libggml.a"
+    },
+    "ggml-base::@5dca07ab0e77b5af6ddc": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "ggml-base",
+      "output": "D:\\ETERNAL SOFTWEAR\\Alterego-HH-Android-v0.3.1-llama\\Alterego-HH-Android-v0.3.1-llama\\app\\.cxx\\Debug\\733y1q3t\\arm64-v8a\\_deps\\llama-build\\ggml\\src\\libggml-base.a"
+    },
+    "ggml-cpu::@5dca07ab0e77b5af6ddc": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "ggml-cpu",
+      "output": "D:\\ETERNAL SOFTWEAR\\Alterego-HH-Android-v0.3.1-llama\\Alterego-HH-Android-v0.3.1-llama\\app\\.cxx\\Debug\\733y1q3t\\arm64-v8a\\_deps\\llama-build\\ggml\\src\\libggml-cpu.a"
+    },
+    "llama::@af043c1aa1ae7f9d767d": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "llama",
+      "output": "D:\\ETERNAL SOFTWEAR\\Alterego-HH-Android-v0.3.1-llama\\Alterego-HH-Android-v0.3.1-llama\\app\\.cxx\\Debug\\733y1q3t\\arm64-v8a\\_deps\\llama-build\\src\\libllama.a"
+    },
+    "localintent_llama::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "localintent_llama",
+      "output": "D:\\ETERNAL SOFTWEAR\\Alterego-HH-Android-v0.3.1-llama\\Alterego-HH-Android-v0.3.1-llama\\app\\build\\intermediates\\cxx\\Debug\\733y1q3t\\obj\\arm64-v8a\\liblocalintent_llama.so",
+      "runtimeFiles": [
+        "C:\\Users\\THEGODOFBUSINESSMAN\\AppData\\Local\\Android\\Sdk\\ndk\\28.2.13676358\\toolchains\\llvm\\prebuilt\\windows-x86_64\\lib\\clang\\19\\lib\\linux\\aarch64\\libomp.so"
+      ]
+    }
+  },
+  "toolchains": {
+    "toolchain": {
+      "cCompilerExecutable": "C:\\Users\\THEGODOFBUSINESSMAN\\AppData\\Local\\Android\\Sdk\\ndk\\28.2.13676358\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe",
+      "cppCompilerExecutable": "C:\\Users\\THEGODOFBUSINESSMAN\\AppData\\Local\\Android\\Sdk\\ndk\\28.2.13676358\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe"
+    }
+  },
+  "cFileExtensions": [
+    "c"
+  ],
+  "cppFileExtensions": [
+    "cpp"
+  ]
+}

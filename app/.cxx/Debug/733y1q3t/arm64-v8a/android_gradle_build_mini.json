@@ -1,0 +1,58 @@
+{
+  "buildFiles": [
+    "D:\\ETERNAL SOFTWEAR\\Alterego-HH-Android-v0.3.1-llama\\Alterego-HH-Android-v0.3.1-llama\\app\\.cxx\\Debug\\733y1q3t\\arm64-v8a\\_deps\\llama-src\\CMakeLists.txt",
+    "D:\\ETERNAL SOFTWEAR\\Alterego-HH-Android-v0.3.1-llama\\Alterego-HH-Android-v0.3.1-llama\\app\\.cxx\\Debug\\733y1q3t\\arm64-v8a\\_deps\\llama-src\\ggml\\CMakeLists.txt",
+    "D:\\ETERNAL SOFTWEAR\\Alterego-HH-Android-v0.3.1-llama\\Alterego-HH-Android-v0.3.1-llama\\app\\.cxx\\Debug\\733y1q3t\\arm64-v8a\\_deps\\llama-src\\ggml\\src\\CMakeLists.txt",
+    "D:\\ETERNAL SOFTWEAR\\Alterego-HH-Android-v0.3.1-llama\\Alterego-HH-Android-v0.3.1-llama\\app\\.cxx\\Debug\\733y1q3t\\arm64-v8a\\_deps\\llama-src\\ggml\\src\\ggml-cpu\\CMakeLists.txt",
+    "D:\\ETERNAL SOFTWEAR\\Alterego-HH-Android-v0.3.1-llama\\Alterego-HH-Android-v0.3.1-llama\\app\\.cxx\\Debug\\733y1q3t\\arm64-v8a\\_deps\\llama-src\\src\\CMakeLists.txt",
+    "D:\\ETERNAL SOFTWEAR\\Alterego-HH-Android-v0.3.1-llama\\Alterego-HH-Android-v0.3.1-llama\\app\\src\\main\\cpp\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "C:\\Users\\THEGODOFBUSINESSMAN\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-C",
+      "D:\\ETERNAL SOFTWEAR\\Alterego-HH-Android-v0.3.1-llama\\Alterego-HH-Android-v0.3.1-llama\\app\\.cxx\\Debug\\733y1q3t\\arm64-v8a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "C:\\Users\\THEGODOFBUSINESSMAN\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-C",
+    "D:\\ETERNAL SOFTWEAR\\Alterego-HH-Android-v0.3.1-llama\\Alterego-HH-Android-v0.3.1-llama\\app\\.cxx\\Debug\\733y1q3t\\arm64-v8a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "ggml-cpu::@5dca07ab0e77b5af6ddc": {
+      "artifactName": "ggml-cpu",
+      "abi": "arm64-v8a",
+      "output": "D:\\ETERNAL SOFTWEAR\\Alterego-HH-Android-v0.3.1-llama\\Alterego-HH-Android-v0.3.1-llama\\app\\.cxx\\Debug\\733y1q3t\\arm64-v8a\\_deps\\llama-build\\ggml\\src\\libggml-cpu.a",
+      "runtimeFiles": []
+    },
+    "ggml::@5dca07ab0e77b5af6ddc": {
+      "artifactName": "ggml",
+      "abi": "arm64-v8a",
+      "output": "D:\\ETERNAL SOFTWEAR\\Alterego-HH-Android-v0.3.1-llama\\Alterego-HH-Android-v0.3.1-llama\\app\\.cxx\\Debug\\733y1q3t\\arm64-v8a\\_deps\\llama-build\\ggml\\src\\libggml.a",
+      "runtimeFiles": []
+    },
+    "ggml-base::@5dca07ab0e77b5af6ddc": {
+      "artifactName": "ggml-base",
+      "abi": "arm64-v8a",
+      "output": "D:\\ETERNAL SOFTWEAR\\Alterego-HH-Android-v0.3.1-llama\\Alterego-HH-Android-v0.3.1-llama\\app\\.cxx\\Debug\\733y1q3t\\arm64-v8a\\_deps\\llama-build\\ggml\\src\\libggml-base.a",
+      "runtimeFiles": []
+    },
+    "localintent_llama::@6890427a1f51a3e7e1df": {
+      "artifactName": "localintent_llama",
+      "abi": "arm64-v8a",
+      "output": "D:\\ETERNAL SOFTWEAR\\Alterego-HH-Android-v0.3.1-llama\\Alterego-HH-Android-v0.3.1-llama\\app\\build\\intermediates\\cxx\\Debug\\733y1q3t\\obj\\arm64-v8a\\liblocalintent_llama.so",
+      "runtimeFiles": [
+        "C:\\Users\\THEGODOFBUSINESSMAN\\AppData\\Local\\Android\\Sdk\\ndk\\28.2.13676358\\toolchains\\llvm\\prebuilt\\windows-x86_64\\lib\\clang\\19\\lib\\linux\\aarch64\\libomp.so"
+      ]
+    },
+    "llama::@af043c1aa1ae7f9d767d": {
+      "artifactName": "llama",
+      "abi": "arm64-v8a",
+      "output": "D:\\ETERNAL SOFTWEAR\\Alterego-HH-Android-v0.3.1-llama\\Alterego-HH-Android-v0.3.1-llama\\app\\.cxx\\Debug\\733y1q3t\\arm64-v8a\\_deps\\llama-build\\src\\libllama.a",
+      "runtimeFiles": []
+    }
+  }
+}

@@ -1,0 +1,50 @@
+--- /home/claude/alterego/Alterego-HH-Android-Enhanced-v0.3.0/app/src/main/java/com/homoauctus/alterego/hh/ui/theme/Controls.kt	2026-12-23 21:07:14.000000000 +0000
++++ app/src/main/java/com/homoauctus/alterego/hh/ui/theme/Controls.kt	2026-12-24 02:22:08.953305701 +0000
+@@ -36,6 +36,8 @@
+ import androidx.compose.ui.semantics.semantics
+ import androidx.compose.ui.text.font.FontWeight
+ import androidx.compose.ui.text.style.TextAlign
++import androidx.compose.ui.viewinterop.pointerInteropFilter
++import android.view.MotionEvent
+ import androidx.compose.ui.unit.Dp
+ import androidx.compose.ui.unit.dp
+ import androidx.compose.ui.unit.sp
+@@ -232,3 +234,14 @@
+ fun ButtonPair(content: @Composable RowScope.() -> Unit) {
+     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp), content = content)
+ }
++
++/**
++ * Rejects taps on a control while another window is drawn over it (tapjacking): Compose's `clickable` has no
++ * equivalent of the View system's `setFilterTouchesWhenObscured(true)`. `pointerInteropFilter` exposes the raw
++ * MotionEvent, which carries FLAG_WINDOW_IS_OBSCURED / FLAG_WINDOW_IS_PARTIALLY_OBSCURED. Pass it through the
++ * `modifier` parameter so it runs before `.clickable()` and can swallow the event before the click is recognised.
++ */
++fun Modifier.rejectTouchesWhenObscured(): Modifier = this.pointerInteropFilter { event ->
++    (event.flags and MotionEvent.FLAG_WINDOW_IS_OBSCURED) != 0 ||
++        (event.flags and MotionEvent.FLAG_WINDOW_IS_PARTIALLY_OBSCURED) != 0
++}
+--- /home/claude/alterego/Alterego-HH-Android-Enhanced-v0.3.0/app/src/main/java/com/homoauctus/alterego/hh/ui/chat/CardViews.kt	2026-12-23 21:07:14.000000000 +0000
++++ app/src/main/java/com/homoauctus/alterego/hh/ui/chat/CardViews.kt	2026-12-24 02:22:08.953229876 +0000
+@@ -35,6 +35,7 @@
+ import com.homoauctus.alterego.hh.app.ChatCard
+ import com.homoauctus.alterego.hh.app.ChatUserGate
+ import com.homoauctus.alterego.hh.risk.RiskCategory
++import com.homoauctus.alterego.hh.ui.theme.rejectTouchesWhenObscured
+ import com.homoauctus.alterego.hh.ui.theme.ButtonKind
+ import com.homoauctus.alterego.hh.ui.theme.ButtonPair
+ import com.homoauctus.alterego.hh.ui.theme.MonoStyle
+@@ -140,11 +141,11 @@
+                 ConfirmDetails(copy)
+                 copy.note?.let { Text(it, fontSize = 12.5.sp, lineHeight = 18.sp, color = c.textSub) }
+                 ButtonPair {
+-                    PuButton(tr("Deny", "거부"), { onAnswer(card.id, ChatUserGate.CONFIRM_NO) }, Modifier.weight(1f), ButtonKind.OUTLINE)
++                    PuButton(tr("Deny", "거부"), { onAnswer(card.id, ChatUserGate.CONFIRM_NO) }, Modifier.weight(1f).rejectTouchesWhenObscured(), ButtonKind.OUTLINE)
+                     PuButton(
+                         copy.allowLabel,
+                         { onAnswer(card.id, ChatUserGate.CONFIRM_YES) },
+-                        Modifier.weight(1f),
++                        Modifier.weight(1f).rejectTouchesWhenObscured(),
+                         if (look.danger) ButtonKind.DANGER else ButtonKind.PRIMARY,
+                     )
+                 }

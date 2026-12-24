@@ -1,0 +1,25 @@
+# Build et caches
+build/
+.gradle/
+.kotlin/
+*.iml
+.idea/
+.DS_Store
+
+# Configuration locale : jamais versionnée
+local.properties
+.env
+
+# Secrets de signature : jamais versionnés
+keystore.properties
+*.jks
+*.keystore
+
+# Artefacts
+*.apk
+dist/
+__pycache__/
+
+# Poids de modèle : trop gros pour Git (limite 100 Mo) ; à joindre à la release ou à télécharger.
+*.gguf
+/model/
